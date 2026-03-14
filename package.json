@@ -1,0 +1,13 @@
+{
+  "name": "sdh-devserver",
+  "version": "1.0.0",
+  "description": "Companion dev server for Stripe Decline Helper extension",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --ext-dir ../stripe-helper-extension"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: sdh-devserver
+    runtime: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: AUTH_TOKEN
+        generateValue: true   # Render auto-generates a random secret
